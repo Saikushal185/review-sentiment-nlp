@@ -1,3 +1,4 @@
 # Changelog
 
 - TF-IDF + logistic regression baseline
+- n-gram features (1,2) for context
