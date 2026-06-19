@@ -7,3 +7,4 @@
 - precision/recall/F1 reporting
 - confusion matrix export
 - model persistence via joblib
+- input validation in app
