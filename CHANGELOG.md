@@ -5,3 +5,4 @@
 - class-weight balancing for skewed labels
 - stratified train/test split
 - precision/recall/F1 reporting
+- confusion matrix export
