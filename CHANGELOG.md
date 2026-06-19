@@ -8,3 +8,4 @@
 - confusion matrix export
 - model persistence via joblib
 - input validation in app
+- README usage instructions
