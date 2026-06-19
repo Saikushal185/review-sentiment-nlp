@@ -1,0 +1,116 @@
+{
+  "sentiment": {
+    "logistic_regression": {
+      "macro_f1": 0.9592
+    },
+    "linear_svc": {
+      "macro_f1": 0.9616
+    },
+    "best_model": "linear_svc"
+  },
+  "complaint_topics": {
+    "topic_0": {
+      "top_words": [
+        "buying",
+        "battery",
+        "support",
+        "emails",
+        "replied",
+        "regret",
+        "runs",
+        "sizes"
+      ],
+      "share": 0.224
+    },
+    "topic_1": {
+      "top_words": [
+        "box",
+        "pixels",
+        "right",
+        "dead",
+        "arrived",
+        "crushed",
+        "money",
+        "expected"
+      ],
+      "share": 0.138
+    },
+    "topic_2": {
+      "top_words": [
+        "service",
+        "customer",
+        "unhelpful",
+        "rude",
+        "minutes",
+        "disappointed",
+        "money",
+        "uncomfortable"
+      ],
+      "share": 0.113
+    },
+    "topic_3": {
+      "top_words": [
+        "dim",
+        "display",
+        "washed",
+        "money",
+        "save",
+        "expected",
+        "uncomfortable",
+        "feels"
+      ],
+      "share": 0.109
+    },
+    "topic_4": {
+      "top_words": [
+        "day",
+        "screen",
+        "scratched",
+        "fit",
+        "tight",
+        "awkward",
+        "money",
+        "save"
+      ],
+      "share": 0.163
+    },
+    "topic_5": {
+      "top_words": [
+        "light",
+        "week",
+        "broke",
+        "use",
+        "buying",
+        "battery",
+        "disappointed",
+        "life"
+      ],
+      "share": 0.09
+    },
+    "topic_6": {
+      "top_words": [
+        "month",
+        "waiting",
+        "refund",
+        "started",
+        "falling",
+        "seams",
+        "apart",
+        "daily"
+      ],
+      "share": 0.164
+    }
+  },
+  "aspect_eval": {
+    "overall_accuracy": 0.9748,
+    "per_aspect": {
+      "shipping": 0.985,
+      "quality": 0.993,
+      "price": 0.885,
+      "battery": 0.983,
+      "screen": 0.992,
+      "customer_service": 0.976,
+      "fit": 0.992
+    }
+  }
+}
