@@ -6,3 +6,4 @@
 - stratified train/test split
 - precision/recall/F1 reporting
 - confusion matrix export
+- model persistence via joblib
