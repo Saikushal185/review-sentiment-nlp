@@ -9,3 +9,4 @@
 - model persistence via joblib
 - input validation in app
 - README usage instructions
+- pinned dependency versions
